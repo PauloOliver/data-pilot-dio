@@ -1,9 +1,15 @@
 # data-pilot-dio
 O Data Pilot é um projeto de análise de vendas desenvolvido em Python para o curso da DIO.
 
+
+
 # Data Pilot
 
 O Data Pilot é um projeto de análise de vendas desenvolvido em Python para o curso da DIO. A ideia foi criar um painel interativo usando Streamlit e Plotly, que permite visualizar informações sobre as vendas e também fazer perguntas sobre os dados em português, utilizando IA através do OpenRouter.
+
+<img width="1320" height="617" alt="image" src="https://github.com/user-attachments/assets/e9b3e429-e693-45bf-aedd-be60c08c2cb4" />
+
+<img width="1319" height="614" alt="image" src="https://github.com/user-attachments/assets/3aa300e5-95c4-42bd-b0fe-5b324c79d6e1" />
 
 ## Sobre o projeto
 
