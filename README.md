@@ -7,7 +7,7 @@ O Data Pilot é um projeto de análise de vendas desenvolvido em Python para o c
 
 ## Sobre o projeto
 
-O projeto utiliza uma base de vendas (`sales.csv`) disponibilizada durante as aulas, contendo informações sobre pedidos, produtos, clientes, datas, cidades, preços e status.
+O projeto utiliza uma base de vendas (`sales.csv`) disponibilizada no GitHub (`https://github.com/namaca/data-pilot/tree/main/data`) por um compatriota de curso, contendo informações sobre pedidos, produtos, clientes, datas, cidades, preços e status.
 
 Para trabalhar com esses dados, criei uma etapa de tratamento utilizando Pandas no arquivo `data_prep.py`, onde são feitas a conversão de datas, padronização dos status, remoção de duplicados e criação da coluna de receita. Ao final, os dados tratados são salvos em `sales_clean.csv`.
 
